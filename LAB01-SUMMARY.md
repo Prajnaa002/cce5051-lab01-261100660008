@@ -8,10 +8,10 @@ How to fill this in
 - Commit this file as you go, with a message such as: docs(summary): add step 2
 -->
 
-- **Name:** TODO
-- **ID:** TODO
-- **Repository:** TODO  <!-- https://github.com/<your-username>/cce5051-lab01-<your-id> -->
-- **Git version:** TODO  <!-- output of: git --version -->
+- **Name:** Prajna
+- **ID:** 261100660008
+- **Repository:** https://github.com/Prajnaa002/cce5051-lab01-261100660008  <!-- https://github.com/<your-username>/cce5051-lab01-<your-id> -->
+- **Git version:** git version 2.54.0 (Apple Git-157)  <!-- output of: git --version -->
 
 ---
 
@@ -20,11 +20,17 @@ How to fill this in
 **`git log --oneline` after step 1:**
 
 ```text
+prajna@PRAJNAs-MacBook-Air cce5051-lab01-261100660008 % git log --oneline
+80d6dd7 (HEAD -> main, origin/main, origin/HEAD) chore: ignore env files
+1399324 feat(events): add the open source sprint
+32c79f0 fix(events): correct the hackathon title
+68a1bf1 Initial commit
 TODO
 ```
 
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
-TODO
+- `git diff`: Shows changes made in my working directory that have not yet been staged.
+- `git diff --staged`: Shows changes that I have staged using `git add` and that are ready to be committed.
 
 ## Step 2 · A commit hook the whole team shares
 
