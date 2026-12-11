@@ -103,14 +103,21 @@ Git rejected my push because my teammate had already pushed a new commit to GitH
 
 ## Step 4 · A pull request
 
-**Link to your merged pull request:** TODO
+**Link to your merged pull request:** https://github.com/Prajnaa002/cce5051-lab01-261100660008/pull/1
 
-**Who reviewed it, and what did they ask for?** TODO
+**Who reviewed it, and what did they ask for?** Worked alone and added a docstring explaining what count returns.
 
 **`git log --oneline --graph -5` on main after `git pull`:**
 
 ```text
-TODO
+*   4fb8a2c (HEAD -> main, origin/main, origin/HEAD) Merge pull request #1 from Prajnaa002/feature/count
+|\  
+| * 91e0571 docs(events): explain what count returns
+| * 3d179ad feat(events): show how many events there are
+|/  
+* 4b28027 docs(summary): add step 3
+*   d2608c7 Merge branch 'main' of https://github.com/Prajnaa002/cce5051-lab01-261100660008
+|\ 
 ```
 
 ## Step 5 · A release, and which workflow you used
