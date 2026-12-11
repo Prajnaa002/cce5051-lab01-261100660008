@@ -61,23 +61,45 @@ This tells Git to use the shared hooks from the repository.
 **The error `git push` printed when it was rejected:**
 
 ```text
-TODO
+To https://github.com/Prajnaa002/cce5051-lab01-261100660008.git
+ ! [rejected]        main -> main (fetch first)
+error: failed to push some refs to 'https://github.com/Prajnaa002/cce5051-lab01-261100660008.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 ```
 
 **The conflict as Git left it in `events.py` (with the marker lines):**
 
 ```text
-TODO
+EVENTS = [
+    ("Mon", "Cloud club meetup"),
+    <<<<<<< HEAD
+    ("Thu", "Placement talk"),
+    =======
+    ("Wed", "Placement talk, 10 am, Room 101"),
+    >>>>>>> c9edd9fa2c38930256d13440891add609877edf5
+    ("Fri", "Hackathon kick-off"),
+    ("Sat", "Open source sprint"),
+]
 ```
 
 **`git log --oneline --graph -5` after you pushed the merge:**
 
 ```text
-TODO
+*   d2608c7 (HEAD -> main, origin/main, origin/HEAD) Merge branch 'main' of https://github.com/Prajnaa002/cce5051-lab01-261100660008
+|\  
+| * c9edd9f feat(events): add time and room for the placement talk
+* | 0af41e6 fix(events): move the placement talk to thursday
+|/  
+* 1db68c0 docs(summary): add step 2
+* 319f2f2 build: share git hooks with the team
 ```
 
 **In your own words: why was your push rejected, and why did `git pull` stop with a conflict instead of merging on its own?**
-TODO
+Git rejected my push because my teammate had already pushed a new commit to GitHub that was missing in my local repository. Used git pull to download and merge the teammate's changes. Since both of us modified the same line, Git reported a merge conflict. Resolved it manually by keeping both changes and then committed and pushed the merge.
 
 ## Step 4 · A pull request
 
