@@ -38,19 +38,23 @@ TODO
 
 | Message | Result |
 |---|---|
-| `added new event` | TODO |
-| `Feat: add an event` | TODO |
-| `feat(events): add a long list of every single event that the cloud club is planning for this term` | TODO |
-| `fix(events): sort events by day` | TODO |
+| `added new event` | Refused - commit-msg: "added new event" does not follow our commit rules. Subject: starts with a lower-case letter, no full stop at the end |
+| `Feat: add an event` | Refused - commit-msg: "Feat: add an event" does not follow our commit rules. Subject: starts with a lower-case letter, no full stop at the end|
+| `feat(events): add a long list of every single event that the cloud club is planning for this term` | Refused - commit-msg: the first line has 97 characters. Keep it to 72 or fewer. |
+| `fix(events): sort events by day` | Accepted - follows the required format |
 
 **`git ls-files -s .githooks`:**
 
 ```text
-TODO
+100755 e1e99d3ea25f3f8434216868d116e6870f97dfbc 0       .githooks/commit-msg
+100755 a579e755fe43c7d890ba6e888ed643473e7fe1bd 0       .githooks/pre-commit
 ```
 
 **In your own words: why does a teammate who clones your repository not get your hooks automatically, and what one command do they need to run?**
-TODO
+Git does not automatically share hooks stored in the default `.git/hooks` directory because this directory is not tracked by Git. We stored the hooks in the `.githooks` directory, which is committed to the repository. After cloning,they need to run:
+`git config core.hooksPath .githooks`
+
+This tells Git to use the shared hooks from the repository.
 
 ## Step 3 · A teammate pushes first
 
