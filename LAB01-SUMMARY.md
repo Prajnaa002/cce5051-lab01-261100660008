@@ -125,14 +125,29 @@ Git rejected my push because my teammate had already pushed a new commit to GitH
 **`git show v1.0.0 --stat` (first 12 lines are enough):**
 
 ```text
-TODO
+tag v1.0.0
+Tagger: Prajna <prajnaa02@gmail.com>
+Date:   Sat Dec 12 21:19:19 2026 +0530
+
+Release 1.0.0
+
+commit 56ad0a949bb762b38d413621b3ea8b17b0ca7db4 (HEAD -> main, tag: v1.0.0, origin/main, origin/HEAD)
+Author: Prajna <prajnaa02@gmail.com>
+Date:   Fri Dec 11 22:48:04 2026 +0530
+
+    docs(summary): add step 4
+
+ LAB01-SUMMARY.md | 13 ++++++++++---
+ 1 file changed, 10 insertions(+), 3 deletions(-)
 ```
 
 **Which workflow did this repository follow today: trunk-based development, GitHub flow or GitFlow? Give two facts from your history that show it.**
-TODO
+Followed trunk-based development using GitHub Flow.
+Created a short-lived feature/count branch and merged it into main through Pull Request #1.
+Created the v1.0.0 release tag directly on the main branch instead of creating a separate release branch.
 
 **A team ships a desktop app once every three months, and shops keep using old versions for a year. Which workflow would you choose for them, and why?**
-TODO
+I would choose GitFlow because the desktop app has scheduled releases every three months, and older versions need to be supported for a year. GitFlow allows separate release branches to stabilize and maintain different versions while new features continue to be developed on the develop branch. This makes it easier to fix bugs and provide updates for older versions without affecting ongoing development.
 
 ## Step 6 · Self-check
 
