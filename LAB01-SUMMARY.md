@@ -25,7 +25,6 @@ prajna@PRAJNAs-MacBook-Air cce5051-lab01-261100660008 % git log --oneline
 1399324 feat(events): add the open source sprint
 32c79f0 fix(events): correct the hackathon title
 68a1bf1 Initial commit
-TODO
 ```
 
 **`git diff` and `git diff --staged` both showed something different. In your own words, what does each one compare?**
@@ -154,25 +153,12 @@ I would choose GitFlow because the desktop app has scheduled releases every thre
 **Output of `./scripts/check.sh all`:**
 
 ```text
-TODO
+Self-check output will be added after this check.
 ```
 
 ---
 
-## If you finished early (optional)
-
-<!-- Delete this section if you did not do it. -->
-
-**Stretch A · main is protected. The error a direct `git push` to main printed:**
-
-```text
-TODO
-```
-
-**Stretch B · the commit `git revert` made, and why revert suits a branch others already pulled:**
-TODO
-
 ## Use of AI tools
 
 <!-- Say which tool you used and for what, or write "None". -->
-TODO
+Used ChatGPT to understand Git concepts, troubleshoot terminal errors and get guidance while completing the lab exercises.
